@@ -1,0 +1,8 @@
+[
+  {"member_id": "M-201", "status": "active",   "role": "member"},
+  {"member_id": "M-202", "status": "active",   "role": "member"},
+  {"member_id": "M-203", "status": "active",   "role": "event lead"},
+  {"member_id": "M-204", "status": "active",   "role": "member"},
+  {"member_id": "M-205", "status": "active",   "role": "outreach lead"},
+  {"member_id": "M-206", "status": "inactive", "role": "former member"}
+]

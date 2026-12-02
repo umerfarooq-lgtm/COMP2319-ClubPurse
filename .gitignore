@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+state/
+index/
+.env
+*.pyc
+PLAN.md
+_report/
+VIDEO_SCRIPT.md
+COMP2319_Farooq_Umer_Report.docx
+COMP2319_Farooq_Umer_Report.pdf
+reports/*.log
+reports/history/*.log

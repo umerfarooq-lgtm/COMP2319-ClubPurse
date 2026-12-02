@@ -1,0 +1,4 @@
+# Exact versions used for the saved runs in reports/ (Python 3.13, Windows 10).
+# The agent itself uses only the Python standard library (it calls Ollama's HTTP API directly);
+# pytest is for the offline tests.
+pytest==9.2.0

@@ -1,0 +1,8 @@
+{
+  "soul_md_tokens": 479,
+  "tool_specs_tokens": 403,
+  "fixed_overhead_per_call": 882,
+  "template_and_hi_tokens": 30,
+  "model": "qwen2.5:3b",
+  "how": "prompt_eval_count of three calls: empty system, SOUL.md only, SOUL.md + tool specs"
+}

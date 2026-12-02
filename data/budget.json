@@ -1,0 +1,9 @@
+{
+  "fiscal_year": "2026-27",
+  "categories": {
+    "parts":  {"allocated": 1200.00, "spent": 820.00},
+    "travel": {"allocated": 900.00,  "spent": 800.00},
+    "food":   {"allocated": 400.00,  "spent": 250.00},
+    "events": {"allocated": 600.00,  "spent": 300.00}
+  }
+}
