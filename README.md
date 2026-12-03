@@ -6,6 +6,7 @@ human treasurer can approve.**
 
 - Author: **Umer Farooq**
 - Course: COMP 2319 Introduction to Artificial Intelligence, Fall 2026 (Comprehensive Project)
+- Video (6:28): https://drive.google.com/file/d/19b58feGLQ6dsZxrgfRqu2rtSvlQIRfjG/view
 - The club (Riverbend Robotics Club), its members, claims, budget and rules are all **invented**.
 
 ![ClubPurse design](docs_img/design.png)
